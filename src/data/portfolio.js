@@ -49,7 +49,16 @@ export const PROJECTS = [
 export const EXPERIENCE = [
   {
     number: "01",
+    title: "Internship Trainee",
+    subtitle: "InfoLabz · Internship · Gujarat",
+    description:
+      "During my internship at InfoLabz, I worked as a Web Development Intern where I gained hands-on experience in backend and frontend technologies. I primarily focused on Python-based web frameworks, while also learning the basics of frontend development using HTML, CSS, and JavaScript. I also explored both Relational Databases (MySQL, PostgreSQL) and NoSQL Databases (MongoDB) to understand data modeling and integration within web applications.",
+    year: "Jun 2024 – Aug 2024",
+  },
+  {
+    number: "02",
     title: "Open to Internships & Roles",
+    subtitle: null,
     description:
       "Building full-stack web applications and systems tools while seeking software engineering internships and entry-level opportunities.",
     year: "2026",

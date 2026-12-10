@@ -281,14 +281,21 @@ export function WorkSection() {
                   key={item.number}
                   className="border-b border-outline-variant py-gutter-lg"
                 >
-                  <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md lg:gap-gutter-lg items-start lg:items-center">
+                  <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md lg:gap-gutter-lg items-start">
                     <div className="lg:col-span-4 flex items-baseline gap-gutter-md">
                       <span className="font-label text-label-sm text-primary tabular-nums">
                         {item.number}
                       </span>
-                      <h3 className="font-title text-title-lg text-on-surface">
-                        {item.title}
-                      </h3>
+                      <div className="flex flex-col gap-gutter-xs">
+                        <h3 className="font-title text-title-lg text-on-surface">
+                          {item.title}
+                        </h3>
+                        {item.subtitle && (
+                          <span className="font-label text-label-sm text-on-surface-variant">
+                            {item.subtitle}
+                          </span>
+                        )}
+                      </div>
                     </div>
                     <div className="lg:col-span-6">
                       <p className="font-body text-body-md text-on-surface-variant text-pretty">
@@ -296,7 +303,7 @@ export function WorkSection() {
                       </p>
                     </div>
                     <div className="lg:col-span-2 flex items-center lg:justify-end">
-                      <span className="font-label text-label-sm text-primary tabular-nums">
+                      <span className="font-label text-label-sm text-primary tabular-nums whitespace-nowrap">
                         {item.year}
                       </span>
                     </div>
