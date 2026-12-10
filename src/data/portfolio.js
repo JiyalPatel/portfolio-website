@@ -37,10 +37,10 @@ export const PROJECTS = [
     number: "01",
     name: "VELOX",
     description: "URL shortener and customizable QR code generator.",
-    tags: ["TypeScript", "PostgreSQL"],
+    tags: ["React.js", "Node.js", "MongoDB"],
     year: "2026",
-    liveUrl: "https://github.com",
-    sourceUrl: "https://github.com",
+    liveUrl: "https://velox-link.vercel.app/",
+    sourceUrl: "https://github.com/JiyalPatel/VELOX",
     previewImage:
       "https://s3-ap-south-1.amazonaws.com/static.awfis.com/wp-content/uploads/2017/07/07184649/ProjectManagement.jpg",
     previewAlt: "VELOX URL shortener and QR code generator preview",
@@ -84,8 +84,8 @@ export const ALSO_FAMILIAR_WITH = "Also familiar with: Java, C, C++";
 
 export const EDUCATION_ITEMS = [
   {
-    degree: "B.Tech in Computer Engineering",
-    status: "PURSUING",
+    degree: "BE in Computer Engineering",
+    status: "PURSUING · 2025–2028",
     statusHighlight: true,
     institution: "Vishwakarma Government Engineering College (VGEC) · India",
     description:
@@ -93,9 +93,9 @@ export const EDUCATION_ITEMS = [
   },
   {
     degree: "Diploma in Computer Engineering",
-    status: "COMPLETED",
+    status: "COMPLETED · 2022–2025",
     statusHighlight: false,
-    institution: null,
+    institution: "Government Polytechnic, Himmatnagar · India",
     description:
       "Foundations in programming, web development, database systems, and computer architecture.",
   },
@@ -106,11 +106,10 @@ export const CONTACT_DATA = {
   heading: "Let's build something thoughtful.",
   description:
     "Open to software engineering internships, full-time roles, and interesting technical collaborations.",
-  email: "hello@jiyalpatel.dev",
+  email: "jiyalpatel.dev@gmail.com",
   socials: [
-    { label: "GitHub", href: "https://github.com" },
-    { label: "LinkedIn", href: "https://linkedin.com" },
-    { label: "X / Twitter", href: "https://x.com" },
+    { label: "GitHub", href: "https://github.com/JiyalPatel/" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/jiyalpatel/" },
   ],
 };
 
