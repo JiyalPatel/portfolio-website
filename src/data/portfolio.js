@@ -55,14 +55,6 @@ export const EXPERIENCE = [
       "Worked as a Web Development Intern at InfoLabz and gained hands-on experience in Python frameworks, frontend technologies (HTML, CSS, JavaScript), and database management using PostgreSQL and MongoDB.",
     year: "Jun 2024 – Aug 2024",
   },
-  {
-    number: "02",
-    title: "Open to Internships & Roles",
-    subtitle: null,
-    description:
-      "Building full-stack web applications and systems tools while seeking software engineering internships and entry-level opportunities.",
-    year: "2026",
-  },
 ];
 
 export const SKILL_GROUPS = [
