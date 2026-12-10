@@ -9,13 +9,8 @@ export function SectionLabel({ text, triggerScramble }) {
   const hasScrambledRef = useRef(false);
 
   useEffect(() => {
-    if (!triggerScramble || hasScrambledRef.current) return;
+    if (!triggerScramble || hasScrambledRef.current || reducedMotion) return;
     hasScrambledRef.current = true;
-
-    if (reducedMotion) {
-      setDisplayText(text);
-      return;
-    }
 
     const duration = 220;
     let start = null;
@@ -50,7 +45,7 @@ export function SectionLabel({ text, triggerScramble }) {
 
   return (
     <span className="font-label text-label-md text-on-surface-variant uppercase">
-      {displayText}
+      {reducedMotion ? text : displayText}
     </span>
   );
 }
