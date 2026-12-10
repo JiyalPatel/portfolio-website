@@ -52,7 +52,7 @@ export const EXPERIENCE = [
     title: "Internship Trainee",
     subtitle: "InfoLabz · Internship · Gujarat",
     description:
-      "During my internship at InfoLabz, I worked as a Web Development Intern where I gained hands-on experience in backend and frontend technologies. I primarily focused on Python-based web frameworks, while also learning the basics of frontend development using HTML, CSS, and JavaScript. I also explored both Relational Databases (MySQL, PostgreSQL) and NoSQL Databases (MongoDB) to understand data modeling and integration within web applications.",
+      "Web Development Intern focused on Python-based backend frameworks, frontend fundamentals (HTML, CSS, JavaScript), and MySQL, PostgreSQL, and MongoDB.",
     year: "Jun 2024 – Aug 2024",
   },
   {
