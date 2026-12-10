@@ -28,7 +28,7 @@ export function AboutSection() {
                   </p>
                 ))}
               </div>
-              <div className="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-xs border-t border-outline-variant max-w-prose">
+              <div className="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-md border-t border-outline-variant max-w-prose">
                 <span className="font-label text-label-sm text-primary uppercase tracking-wider">
                   {ABOUT_DATA.quote}
                 </span>
