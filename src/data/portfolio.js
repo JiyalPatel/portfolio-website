@@ -41,8 +41,7 @@ export const PROJECTS = [
     year: "2026",
     liveUrl: "https://velox-link.vercel.app/",
     sourceUrl: "https://github.com/JiyalPatel/VELOX",
-    previewImage:
-      "https://s3-ap-south-1.amazonaws.com/static.awfis.com/wp-content/uploads/2017/07/07184649/ProjectManagement.jpg",
+    previewImage: "/Project/velox.webp",
     previewAlt: "VELOX URL shortener and QR code generator preview",
   },
 ];
