@@ -1,45 +1,18 @@
-# Jiyal Patel — Portfolio Website
+# Jiyal Patel — Portfolio
 
-Personal portfolio built with React, Vite, and Tailwind CSS.
+Personal portfolio website of **Jiyal Patel**, a Computer Engineering student and software developer.
 
-## Prerequisites
+## Overview
 
-- Node.js (v18+ recommended)
-- npm
+A minimal, single-page editorial portfolio built with **React**, **Vite**, and **Tailwind CSS**, featuring:
 
-## Getting Started
+- **Interactive ASCII Portrait** — canvas-based portrait with subtle motion and pointer/touch ripple physics
+- **About & Education** — background, BE in Computer Engineering (VGEC), and Diploma in Computer Engineering
+- **Selected Work & Experience** — project showcase (**VELOX**) and internship experience (**InfoLabz**)
+- **Skills & Contact** — tech stack overview, one-click email copy, and resume download
 
-1. **Install dependencies:**
+## Links
 
-   ```bash
-   npm install
-   ```
-
-2. **Start the development server:**
-
-   ```bash
-   npm run dev
-   ```
-
-3. **Build for production:**
-
-   ```bash
-   npm run build
-   ```
-
-4. **Preview the production build locally:**
-
-   ```bash
-   npm run preview
-   ```
-
-5. **Run the linter:**
-
-   ```bash
-   npm run lint
-   ```
-
-## Editing Content
-
-- Portfolio text, navigation items, projects, experience, skills, education, and contact links live in `src/data/portfolio.js`.
-- Place your resume PDF at `public/resume.pdf` so the **Download CV** buttons serve it directly.
+- **GitHub:** [github.com/JiyalPatel](https://github.com/JiyalPatel/)
+- **LinkedIn:** [linkedin.com/in/jiyalpatel](https://www.linkedin.com/in/jiyalpatel/)
+- **Email:** jiyalpatel.dev@gmail.com
