@@ -209,7 +209,7 @@ export function AsciiPortrait() {
       id="ascii-face-canvas"
       aria-label="Interactive ASCII art portrait of Jiyal Patel"
       role="img"
-      className="w-full h-full block cursor-crosshair touch-none"
+      className="w-full h-full block cursor-none touch-none"
     />
   );
 }
