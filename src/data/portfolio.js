@@ -13,7 +13,7 @@ export const RESUME = {
 };
 
 export const HERO_DATA = {
-  eyebrow: "INDEPENDENT DEVELOPER · INDIA",
+  eyebrow: "AVAILABLE FOR OPPORTUNITIES",
   heading: "Building things for the web.",
   description:
     "I'm Jiyal — a developer who enjoys turning ideas into useful software, exploring systems and solving problems.",
@@ -115,7 +115,6 @@ export const CONTACT_DATA = {
 
 export const FOOTER_DATA = {
   copyright: "© 2026 JIYAL PATEL",
-  location: "CRAFTED IN INDIA",
 };
 
 export const ASCII_PORTRAIT_ART = [

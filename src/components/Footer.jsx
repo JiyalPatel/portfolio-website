@@ -7,9 +7,6 @@ export function Footer() {
         <span className="font-label text-label-sm text-on-surface-variant">
           {FOOTER_DATA.copyright}
         </span>
-        <span className="font-label text-label-sm text-on-surface-variant">
-          {FOOTER_DATA.location}
-        </span>
       </div>
     </footer>
   );
