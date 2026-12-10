@@ -1,9 +1,9 @@
 export const NAV_ITEMS = [
-  { label: "About", target: "about", visibilityClass: "hidden sm:inline-block" },
-  { label: "Work", target: "work", visibilityClass: "" },
-  { label: "Skills", target: "skills", visibilityClass: "hidden md:inline-block" },
-  { label: "Education", target: "education", visibilityClass: "hidden md:inline-block" },
-  { label: "Contact", target: "contact", visibilityClass: "hidden sm:inline-block" },
+  { label: "About", target: "about" },
+  { label: "Work", target: "work" },
+  { label: "Skills", target: "skills" },
+  { label: "Education", target: "education" },
+  { label: "Contact", target: "contact" },
 ];
 
 export const RESUME = {
