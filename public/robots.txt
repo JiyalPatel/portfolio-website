@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jiyalpatel.vercel.app/sitemap.xml
